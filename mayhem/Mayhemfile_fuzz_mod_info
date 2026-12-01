@@ -1,0 +1,9 @@
+project: savantenvs/PrismLauncher
+target: fuzz-mod-info
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/fuzz-mod-info/testsuite
+cmds:
+  - cmd: /mayhem/mayhem/build/bin/fuzz_mod_info
+    libfuzzer: true
+    timeout: 10
